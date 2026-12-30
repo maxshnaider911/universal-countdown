@@ -1,0 +1,9 @@
+{
+  "name": "Universal Countdown",
+  "short_name": "Countdown",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100906",
+  "theme_color": "#100906"
+}
